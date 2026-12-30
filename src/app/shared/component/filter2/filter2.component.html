@@ -1,0 +1,35 @@
+<div class="row">
+    <div class="col-md-12 text-center">
+        <h3>Product Filter Task</h3>
+    </div>
+    <div class="col-md-12">
+        <div class="form-group">
+            <label for="search">Search</label>
+            <input type="text" placeholder="Search product by name..." class="form-control" (keyup)="onSearch($event)">
+        </div>
+    </div>
+    <div class="col-md-4 mt-4" *ngFor="let product of productArr | productFilter : searchedValue">
+        <div class="card movieCard">
+            <div class="card-header">
+                <h5>{{product.name}}</h5>
+            </div>
+            <div class="card-body">
+                <figure>
+                    <img [src]="product.image" [alt]="product.name" [title]="product.name" width="300" height="200">
+                    <figcaption>
+                        <h5>{{product.name}}</h5>
+                        <p>{{product.description}}</p>
+                    </figcaption>
+                </figure>
+
+                <div class="product-footer">
+                    <h5 class="text-success">
+                        Price: {{ product.price | currency:'INR':'symbol':'1.0-0' }}
+                    </h5>
+
+                    <button class="btn btn-primary btn-block">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

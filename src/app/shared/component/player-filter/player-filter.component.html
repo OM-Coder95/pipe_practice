@@ -1,0 +1,31 @@
+<h3>Player-fiter Task Using Player and Team Name</h3>
+<div class="card">
+    <div class="card-body">
+        <div class="form-group">
+            <label for="search">Search</label>
+            <input type="text" class="form-control" (keyup)="onSearch($event)">
+        </div>
+        <table class="table table-bordered">
+            <thead>
+                <tr class="text-center">
+                    <th>Sr.No.</th>
+                    <th>Player Name</th>
+                    <th>Team Name</th>
+                    <th>Odi Runs</th>
+                    <th>Test Runs</th>
+                    <th>Debut Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="text-center" *ngFor="let player of playersArr | teamFilter : searchTeam ; let i = index">
+                    <td>{{i + 1}}</td>
+                    <td>{{player.name}}</td>
+                    <td>{{player.team}}</td>
+                    <td>{{player.odiRuns}}</td>
+                    <td>{{player.testRuns}}</td>
+                    <td>{{player.yearDebut}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

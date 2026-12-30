@@ -1,0 +1,61 @@
+<h3>uppercase Pipe</h3>
+<p>uppercase Pipe : {{username | uppercase}}</p>
+<hr>
+
+<h3>lowercase Pipe</h3>
+<p>lowercase Pipe : {{name | lowercase}}</p>
+<hr>
+
+<h3>date pipe</h3>
+<p>Short Date : {{today | date : 'shortDate'}}</p>
+<p>Medium Date : {{today | date : 'mediumDate'}}</p>
+<p>Long Date : {{today | date : 'longDate'}}</p>
+<p>Full Date : {{today | date : 'fullDate'}}</p>
+
+<h3>Custome Date</h3>
+<p>{{today | date : 'dd-MM-yyyy'}}</p>
+<p>{{today | date : 'MM-dd-yyyy'}}</p>
+<p>{{today | date : 'MMM-dd-yyyy'}}</p>
+<h3>Time</h3>
+
+<p>Short time : {{today | date : 'shortTime'}}</p>
+<p>Medium time : {{today | date : 'mediumTime'}}</p>
+<p>Long time : {{today | date : 'longTime'}}</p>
+<p>Full time : {{today | date : 'fullTime'}}</p>
+
+<h3>Custome time</h3>
+<p>{{today | date : 'hh:mm:ss a'}}</p>
+<hr>
+
+
+<h3>currency pipe</h3>
+<p>US Dollers : {{price | currency : 'USD' }}</p>
+<p>Indian Rupees : {{price | currency : 'INR'}}</p>
+<p>Euros : {{price | currency : 'EUR'}}</p>
+<hr>
+
+<h3>decimal pipe</h3>
+<p>{{number1 | number : '3.2-2'}}</p>
+<p>{{number2 | number : '4.2-4'}}</p>
+<p>{{number3 | number : '4.0-0'}}</p>
+
+<h3>percentage pipe</h3>
+<p>{{percentage1 | percent}}</p>
+<p>{{percentage2 | percent}}</p>
+<p>{{percentage3 | percent}}</p>
+
+<h3>Custome Reverse pipe</h3>
+<p>Original Name : {{username2}}</p>
+<p>Reverse Name : {{username2 | reverse}}</p>
+
+<h3>Custome Prefix pipe</h3>
+<p>{{name1 | prefix: 'Mr.'}}</p>
+<p>{{name2 | prefix: 'Dr.'}}</p>
+<p>{{name3 | prefix: 'Er.'}}</p>
+
+<h3>Truncate Pipe</h3>
+<p>{{para | truncate : 6}}</p>
+
+<h3>Power Pipe</h3>
+<p>Power is : {{num | power : 2}}</p>
+<p>Power is : {{num2 | power : 3}}</p>
